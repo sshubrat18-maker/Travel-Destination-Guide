@@ -1,0 +1,38 @@
+Original, unmodified photographs from Wikimedia Commons
+
+Mussoorie View from top of the hill — Mohithdotnet
+https://commons.wikimedia.org/wiki/File:Mussoorie_View_from_top_of_the_hill.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Ramjhula - bridge over the Ganga — Asis K. Chatterjee
+https://commons.wikimedia.org/wiki/File:Ramjhula_-_bridge_over_the_Ganga.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Nainital lake in the morning — dlisbona
+https://commons.wikimedia.org/wiki/File:Nainital_lake_in_the_morning.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+The supplied uttarakhand-map.svg is an illustration for the project.
+
+Additional Wikimedia Commons photographs, displayed with CSS cropping
+
+Entire mussorie — Omkarsawant1996
+https://commons.wikimedia.org/wiki/File:Entire_mussorie.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Mussoorie Snow Over Dehradun — Paul Hamilton
+https://commons.wikimedia.org/wiki/File:Mussoorie_Snow_Over_Dehradun_(14831297545).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Nainital metro — Skalvanov
+https://commons.wikimedia.org/wiki/File:Nainital_metro.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Trayambakeshwar Temple VK — VK1983
+https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Supplied SVG updated with a simplified outline based on GADM via
+https://github.com/geohacker/india/blob/master/state/india_state.geojson
+Town positions based on the coordinates in the three towns' Wikipedia articles.
+Illustrative map for educational use.

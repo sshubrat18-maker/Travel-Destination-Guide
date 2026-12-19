@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel enquiry | RoamUttarakhand</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- The same navigation appears on every page. -->
+    <header>
+        <strong>Roam<span>Uttarakhand</span></strong>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="mussoorie.html">Mussoorie</a>
+            <a href="rishikesh.html">Rishikesh</a>
+            <a href="nainital.html">Nainital</a>
+            <a href="itineraries.html">Itineraries</a>
+            <a href="budgets.html">Budgets</a>
+            <a href="enquiry.html">Enquiry</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Travel enquiry</h1>
+        <p>Fill in all four fields to prepare an email. Review the draft in your email app and press Send. Replace the sample recipient with a real address before sending.</p>
+        <form onsubmit="checkEnquiry(event)" oninput="document.getElementById('result').textContent = ''; document.getElementById('draft').hidden = true">
+            <label for="name">Full name</label>
+            <input id="name" type="text" required>
+
+            <label for="email">Email address</label>
+            <input id="email" type="email" required pattern=".+@.+[.].+" title="Enter an address like name@example.com">
+
+            <label for="destination">Destination</label>
+            <select id="destination" required>
+                <option value="">Choose a destination</option>
+                <option>Mussoorie</option>
+                <option>Rishikesh</option>
+                <option>Nainital</option>
+                <option>Undecided</option>
+            </select>
+
+            <label for="message">Your question</label>
+            <textarea id="message" rows="3" required></textarea>
+
+            <button type="submit">Prepare enquiry</button>
+            <p id="result" role="status"></p>
+            <a id="draft" hidden>Open email draft →</a>
+        </form>
+    </main>
+
+    <footer>RoamUttarakhand &middot; Project 9 &middot; Sample travel information for Uttarakhand, India</footer>
+    <script src="script.js"></script>
+</body>
+</html>
